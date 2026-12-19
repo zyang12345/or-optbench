@@ -1,0 +1,27 @@
+{
+  "ta01": {
+    "name": "ta01",
+    "jobs": 15,
+    "machines": 15,
+    "optimum": 1231,
+    "path": "instances/ta01"
+  },
+  "ta21": {
+    "name": "ta21",
+    "jobs": 20,
+    "machines": 20,
+    "optimum": null,
+    "bounds": {
+      "upper": 1644,
+      "lower": 1539
+    },
+    "path": "instances/ta21"
+  },
+  "ta31": {
+    "name": "ta31",
+    "jobs": 30,
+    "machines": 15,
+    "optimum": 1764,
+    "path": "instances/ta31"
+  }
+}
